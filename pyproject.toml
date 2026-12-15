@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "akinci-ajan"
+version = "0.2.0"
+description = "Maliyet duyarlı Şelale Zenginleştirme ve Yerel Yapay Zekâ Ajanları ile açık kaynaklı OSINT & B2B teknik istihbarat motoru"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Bahattin Yunus" }]
+dependencies = [
+    "pydantic>=2.7.0",
+    "PyYAML>=6.0.1",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.27.0",
+    "dnspython>=2.6.1",
+    "beautifulsoup4>=4.12.3",
+    "tenacity>=8.3.0",
+    "rich>=13.7.1",
+]
+
+[project.optional-dependencies]
+crawler = ["crawl4ai>=0.3.7", "playwright>=1.45.0"]
+api = ["fastapi>=0.111.0", "uvicorn>=0.30.0"]
+parquet = ["pyarrow>=16.0.0"]
+dev = ["pytest>=8.2.0", "pytest-asyncio>=0.23.7"]
+
+[project.scripts]
+akinci-ajan = "boru_hatti.orkestrator:main"
+
+[tool.pytest.ini_options]
+testpaths = ["testler"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["ajanlar*", "zenginlestirici*", "kesif*", "boru_hatti*", "semalar*"]

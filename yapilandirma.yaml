@@ -1,0 +1,56 @@
+genel:
+  es_zamanli_hedef_sayisi: 5
+  alan_adi_bekleme_suresi_sn: 2.0
+  istek_zaman_asimi_sn: 15.0
+  kullanici_ajani: "AkinciAjan-OSINT/1.0 (+https://github.com/bahattinyunus/akinci-ajan)"
+
+selale_politikasi:
+  satir_basi_maksimum_maliyet_usd: 0.02
+  catch_all_alan_adlarini_atla: true
+  smtp_dakikalik_limit: 30
+  smtp_zaman_asimi_sn: 8.0
+  adimlar:
+    - kaynak: "github_osint"
+      aktif: true
+      maliyet_usd: 0.0
+    - kaynak: "smtp_permutasyon"
+      aktif: true
+      maliyet_usd: 0.0
+    - kaynak: "hunter_io"
+      aktif: false               # .env içinde HUNTER_API_KEY tanımlıysa true yapın
+      maliyet_usd: 0.01
+    - kaynak: "apollo_io"
+      aktif: false               # .env içinde APOLLO_API_KEY tanımlıysa true yapın
+      maliyet_usd: 0.02
+
+kesif_ajani:
+  saglayici: "ollama"            # Seçenekler: ollama, openai, anthropic
+  model: "qwen2.5:14b"
+  base_url: "http://localhost:11434/v1"
+  sicaklik: 0.1                  # Deterministik çıkarım için düşük sıcaklık
+  maksimum_sayfa_derinligi: 4
+  maksimum_icerik_karakter: 12000
+  oncelikli_yollar:
+    - "/about"
+    - "/hakkimizda"
+    - "/careers"
+    - "/kariyer"
+    - "/jobs"
+    - "/technology"
+    - "/teknoloji"
+    - "/products"
+    - "/urunler"
+    - "/blog"
+    - "/docs"
+  istihbarat_sorulari:
+    - "Kurumun geliştirdiği temel ürünler ve uzmanlaştığı mühendislik alanları nelerdir?"
+    - "Açık iş ilanlarında veya teknik sayfalarda hangi yazılım dilleri, donanımlar ve altyapılar geçiyor?"
+    - "Aktif bir Ar-Ge yatırımı, yeni ürün lansmanı veya büyüme sinyali mevcut mu?"
+
+sentez_ve_skorlama:
+  hedef_kriterler:
+    - "Otonom sistemler, gömülü yazılım, yapay zekâ veya savunma/havacılık teknolojileri geliştiriyor olması"
+    - "Aktif mühendislik ekibi büyütme sinyali (açık teknik ilanlar) bulunması"
+  erisim_metni_uret: true
+  erisim_dili: "tr"
+  maksimum_kelime: 90
