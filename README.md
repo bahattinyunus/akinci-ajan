@@ -415,3 +415,10 @@ Gerçek dünya taramalarında engellenmemek ve kararlı veri toplamak için çek
 ## 📄 Lisans
 
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Özgürce kullanabilir, değiştirebilir ve kendi projelerinize entegre edebilirsiniz. Detaylar için `LICENSE` dosyasına göz atabilirsiniz.
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
