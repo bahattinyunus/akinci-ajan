@@ -1,9 +1,6 @@
 ﻿
 # 🦅 akinci-ajan
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **akinci-ajan**, hedef kurumların, alan adlarının ve açık kaynak ekosistemlerinin dijital izlerini otonom olarak süren; dağınık web verilerini maliyet duyarlı **Şelale Zenginleştirme (Waterfall Enrichment)** ve **Yerel Yapay Zekâ Ajanları (Agentic OSINT)** ile yapılandırılmış teknik ve ticari istihbarata dönüştüren açık kaynaklı bir veri mühendisliği motorudur.
 
 > *"Yüzeydeki statik ve bayat veritabanlarıyla yetinme; canlı sahaya sız, sinyali kaynağında yakala ve ham bilgiyi rafine istihbarata dönüştür."*
